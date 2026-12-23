@@ -1,0 +1,12 @@
+.git
+node_modules
+vendor
+.env
+storage/*.key
+storage/logs/*
+database/*.sqlite
+Template_Laporan
+assets
+*.docx
+*.pdf
+DRAFT_LAPORAN.md
